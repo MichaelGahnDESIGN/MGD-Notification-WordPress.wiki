@@ -17,3 +17,5 @@ Willkommen zur Dokumentation des WordPress-Plugins **MGD Notification Center**. 
 - [Entwicklung und Tests](Entwicklung-und-Tests)
 
 Nutze für den ersten Test eine Staging-Website. Prüfe die Anzeige einmal ausgeloggt und einmal mit einem Testkonto.
+
+- [Neue Plugin-Kollektion: Bedienung, Datenquelle und Sicherheit](Plugin-Kollektion)
